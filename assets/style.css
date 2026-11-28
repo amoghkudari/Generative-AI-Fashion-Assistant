@@ -1,0 +1,457 @@
+/* ==========================================
+   GLOBAL
+========================================== */
+
+.stApp{
+    background: linear-gradient(180deg,#F6F7FB,#ECEFF5);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Hide Streamlit */
+
+#MainMenu,
+header,
+footer{
+    visibility:hidden;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+    background: linear-gradient(135deg,#5A4CFF,#8B5CF6);
+
+    padding:60px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:35px;
+
+    box-shadow:0px 20px 45px rgba(0,0,0,.18);
+
+}
+
+.hero h1{
+
+    font-size:58px;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+    letter-spacing:1px;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+    opacity:.95;
+
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:28px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+/* ==========================================
+   PRODUCT CARD
+========================================== */
+
+.product{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:18px;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    box-shadow:0px 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.product:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0px 18px 35px rgba(0,0,0,.15);
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:16px;
+
+    background:linear-gradient(90deg,#5A4CFF,#FF4F81);
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0px 12px 28px rgba(90,76,255,.45);
+
+}
+
+/* ==========================================
+   TEXT AREA
+========================================== */
+
+textarea{
+
+    border-radius:16px !important;
+
+    border:2px solid #E5E7EB !important;
+
+    padding:15px !important;
+
+    font-size:16px !important;
+
+}
+
+/* ==========================================
+   SELECT BOX
+========================================== */
+
+div[data-baseweb="select"]{
+
+    border-radius:16px;
+
+}
+
+/* ==========================================
+   METRICS
+========================================== */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+   EXPANDERS
+========================================== */
+
+.streamlit-expanderHeader{
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   IMAGES
+========================================== */
+
+img{
+
+    border-radius:20px;
+
+}
+
+/* ==========================================
+   SUCCESS / INFO
+========================================== */
+
+div[data-baseweb="notification"]{
+
+    border-radius:16px;
+
+}
+
+/* ==========================================
+   DOWNLOAD BUTTON
+========================================== */
+
+.stDownloadButton>button{
+
+    width:100%;
+
+    border-radius:12px;
+
+    border:none;
+
+    background:#111827;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+.stDownloadButton>button:hover{
+
+    background:#5A4CFF;
+
+}
+
+/* ==========================================
+   LINK BUTTONS
+========================================== */
+
+.stLinkButton>button{
+
+    width:100%;
+
+    border-radius:12px;
+
+}
+
+/* ==========================================
+   SHOPPING TITLE
+========================================== */
+
+.shopping-title{
+
+    text-align:center;
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    margin-top:60px;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:#777;
+
+    border-top:1px solid #ddd;
+
+}
+
+/* ==========================================
+   TITLES
+========================================== */
+
+h1,h2,h3{
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6B5BFF;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ECECEC;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:35px;
+
+}
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+/* ==========================================
+   PRODUCT PRICE TAG
+========================================== */
+
+/* =========================
+   TRY-ON BADGE OVER MAIN OUTFIT
+   ========================= */
+
+.outfit-wrap{
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.tryon-badge{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 20;
+    width: fit-content;
+}
+
+.tryon-badge button{
+    background: rgba(255,255,255,0.96) !important;
+    color: #111 !important;
+    border: none !important;
+    border-radius: 3px !important;
+    font-size: 9px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.3px !important;
+    padding: 0.22rem 0.48rem !important;
+    min-height: 22px !important;
+    line-height: 1 !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.14) !important;
+    cursor: pointer !important;
+}
+
+.tryon-badge button:hover{
+    background: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+.tryon-badge button:active{
+    transform: translateY(0px);
+}
+.tryon-modal-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom: 8px;
+}
+
+.tryon-modal-header h2{
+    margin: 0 0 10px 0;
+    font-size:28px;
+    font-weight:800;
+}
+
+.tryon-section-title{
+    font-size:18px;
+    font-weight:700;
+    margin-top: 8px;
+    margin-bottom: 6px;
+}
+
+.tryon-subtext{
+    color:#666;
+    margin-bottom: 14px;
+}
+
+.example-card{
+    border-radius: 14px;
+    overflow: hidden;
+    background: #f7f7fb;
+    border: 1px solid #e7e7ef;
+    text-align: center;
+    padding: 8px;
+}
+
+.example-img{
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.example-label{
+    font-size:12px;
+    font-weight:600;
+    color:#444;
+}
+
+}
